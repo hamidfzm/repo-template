@@ -14,7 +14,7 @@ You need `gh` (signed in, with admin rights on the new repo) and `jq`.
    ```
 
    Rerun it after adding jobs to `ci.yml`, passing their names so the ruleset requires them: `scripts/setup-repo.sh owner/name "Tests" "Build"`. It is safe to rerun, and checks already required stay required.
-3. Add the project's own ecosystems to `.github/dependabot.yml`, fill in the setup and commands in `CONTRIBUTING.md`, and replace this README. The template ships an MIT `LICENSE`; swap it if the project needs another.
+3. Add the project's own ecosystems to `.github/dependabot.yml`, fill in the setup and commands in `CONTRIBUTING.md` and the `[INSERT CONTACT METHOD]` in `CODE_OF_CONDUCT.md` (an address that receives conduct reports), and replace this README. The template ships an MIT `LICENSE`; swap it if the project needs another.
 
 ## What you get
 

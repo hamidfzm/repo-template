@@ -12,7 +12,7 @@ Thanks for your interest in contributing!
 
 ## Conventions
 
-- **Commits and PR titles**: [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, `docs:`, `test:`, `ci:`, `chore:`). PRs are squash merged, so the PR title becomes the commit on `main`; CI checks the title and labels the PR for the release notes. Mark a breaking change with `!` (e.g. `feat!:`); the labeler adds the `breaking` label for it.
+- **Commits and PR titles**: [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, `docs:`, `test:`, `ci:`, `chore:`). PRs are squash merged, so the PR title becomes the commit on `main`; CI checks the title and labels the PR for the release notes (PRs from forks are labelled by hand). Mark a breaking change with `!` (e.g. `feat!:`); the labeler adds the `breaking` label for it.
 
 ## Workflow
 
